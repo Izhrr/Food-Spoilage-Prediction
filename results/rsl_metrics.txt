@@ -1,0 +1,12 @@
+RSL REGRESSION MODEL (dengan class sebagai feature)
+Features: ['Mq-135', 'Mq-136', 'Temperature', 'Humidity'] + class (0/1/2)
+Train MAE: 0.7184
+Val MAE: 1.0002
+Test MAE: 1.0584
+Train RMSE: 1.9897
+Val RMSE: 4.1498
+Test RMSE: 4.0918
+Train R2: 0.9997
+Val R2: 0.9988
+Test R2: 0.9988
+Hyperparameters: {'objective': 'reg:squarederror', 'max_depth': 5, 'learning_rate': 0.1, 'n_estimators': 200, 'subsample': 0.8, 'colsample_bytree': 0.8, 'random_state': 42, 'verbosity': 1}
